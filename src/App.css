@@ -1,0 +1,315 @@
+
+.app {
+  min-height: 100vh;
+}
+
+/* Header */
+
+.header {
+  background: linear-gradient(135deg, #5b4bdb, #8874ee);
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.header-icon {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+/* Main Container */
+
+.container {
+  max-width: 1000px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+/* Form Section */
+
+.form-section {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  margin-bottom: 35px;
+}
+
+.form-section h2,
+.events-section h2 {
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+/* Form */
+
+.event-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.form-group input {
+  padding: 13px;
+  border: 1px solid #dcdce8;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 100%;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #6c5ce7;
+  box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.1);
+}
+
+.form-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.primary-btn,
+.cancel-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.primary-btn {
+  background: #6554dc;
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #4e3cc4;
+}
+
+.cancel-btn {
+  background: #eeeeF5;
+  color: #333;
+}
+
+/* Error */
+
+.error {
+  color: #dc2626;
+  font-size: 14px;
+}
+
+/* Events Section */
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  margin-bottom: 0;
+}
+
+.event-count {
+  background: #e9e5ff;
+  color: #5b4bdb;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Event List */
+
+.event-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Event Card */
+
+.event-card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.event-card:hover {
+  transform: translateY(-3px);
+}
+
+.event-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.event-top h3 {
+  font-size: 19px;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.event-date {
+  font-size: 13px;
+  color: #777;
+}
+
+.event-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  background: #f1efff;
+  padding: 8px;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.delete-btn {
+  background: #fff0f0;
+}
+
+/* Countdown */
+
+.countdown-label {
+  margin: 25px 0 12px;
+  color: #777;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.time-box {
+  background: #f1efff;
+  text-align: center;
+  padding: 14px 5px;
+  border-radius: 9px;
+}
+
+.time-box span {
+  display: block;
+  font-size: 25px;
+  font-weight: 700;
+  color: #5b4bdb;
+}
+
+.time-box small {
+  font-size: 11px;
+  color: #777;
+}
+
+/* Event Status */
+
+.event-status {
+  margin-top: 25px;
+  padding: 16px;
+  background: #e8f8ed;
+  color: #15803d;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Empty Message */
+
+.empty-message {
+  text-align: center;
+  background: white;
+  padding: 45px 20px;
+  border-radius: 14px;
+}
+
+.empty-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.empty-message h3 {
+  margin-bottom: 10px;
+}
+
+.empty-message p {
+  color: #777;
+  font-size: 14px;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #888;
+  font-size: 13px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 650px) {
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .event-list {
+    grid-template-columns: 1fr;
+  }
+
+  .form-section {
+    padding: 20px;
+  }
+
+  .countdown {
+    gap: 5px;
+  }
+
+  .time-box {
+    padding: 12px 3px;
+  }
+
+  .time-box span {
+    font-size: 20px;
+  }
+
+  .time-box small {
+    font-size: 10px;
+  }
+
+  .container {
+    margin: 22px auto;
+  }
+}
